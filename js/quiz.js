@@ -109,6 +109,11 @@ function normalize(raw, resolveImage, folderPicked) {
       }
     }
 
+    const stamp = str(q.stamp);
+    if (stamp.length > 12) errors.push(`${at}: "stamp" can be at most 12 characters.`);
+    const stampTone = q.stampTone ?? 'bad';
+    if (!['good', 'bad'].includes(stampTone)) errors.push(`${at}: "stampTone" must be "good" or "bad".`);
+
     const id = str(q.id) || `q${i + 1}`;
     if (ids.has(id)) warnings.push(`${at}: id "${id}" is used more than once.`);
     ids.add(id);
@@ -119,6 +124,7 @@ function normalize(raw, resolveImage, folderPicked) {
       timeLimit, points, readTime,
       speedBonus: typeof q.speedBonus === 'boolean' ? q.speedBonus : defaults.speedBonus,
       reveal: str(q.reveal),
+      stamp, stampTone,
     };
   });
 
