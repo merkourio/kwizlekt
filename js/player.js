@@ -1,7 +1,7 @@
 // Player / phone. Shows only what the player needs: join, the answer
 // buttons, and their own result. Questions and images stay on the big screen.
 import { openChannel, MODE } from './transport.js';
-import { CHOICES, AVATARS, shapeSvg, avatarHtml, wordmark, logoSvg, esc, fmt, ordinal } from './ui.js';
+import { LETTERS, AVATARS, applyTheme, star, dateline, mascot, avatarHtml, wordmark, esc, fmt, ordinal } from './ui.js';
 import { confetti } from './confetti.js';
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -56,6 +56,7 @@ function onMessage(type, p) {
     if (p.phase === 'ended') return ended();
     found = true;
     state = p;
+    applyTheme(p.theme);
     if (me) renderGame();
     return;
   }
@@ -67,7 +68,7 @@ function onMessage(type, p) {
     write(K.profile, me);
     renderMe();
     lastKey = '';
-    if (state) renderGame(); else showWaiting('You’re in!', 'Watch the big screen.');
+    if (state) renderGame(); else showWaiting('You’re on the card', 'Watch the big screen.');
   } else if (type === 'unknown') {
     me = null;
     renderMe();
@@ -100,7 +101,8 @@ function showCode(error = '') {
   me = null; renderMe();
   setView('code', `
     <form class="stack" id="codeForm" autocomplete="off">
-      <h1 class="title">Join the quiz</h1>
+      ${mascot('guard', 'bob')}
+      <h1 class="title slab">Get in the ring</h1>
       <label class="lbl" for="code">Game code</label>
       <input id="code" class="code-in" inputmode="text" autocapitalize="characters" maxlength="4" placeholder="ABCD" value="${esc(code || '')}" required>
       ${error ? `<p class="error">${esc(error)}</p>` : ''}
@@ -112,11 +114,10 @@ function showCode(error = '') {
     e.preventDefault();
     if (input.value.length === 4) { keepAwake(); connect(input.value); }
   });
-  if (!error) input.focus();
 }
 
 function showConnecting() {
-  setView('wait', `<div class="center">${logoSvg('mark bounce')}<p class="sub">Finding game ${esc(code)}…</p></div>`);
+  setView('wait', `<div class="center">${mascot('think', 'bob')}<p class="sub">Looking for game ${esc(code)}…</p></div>`);
 }
 
 function showProfile() {
@@ -126,32 +127,32 @@ function showProfile() {
   let chosen = saved.avatar || AVATARS[(Math.random() * AVATARS.length) | 0].id;
   setView('profile', `
     <form class="stack" id="profileForm" autocomplete="off">
-      <p class="lbl">Game ${esc(code)}</p>
-      <label class="lbl" for="name">Your name</label>
+      ${dateline(`Game ${esc(code)}`).replace('class="dateline"', 'class="dateline rule-line" style="max-width:none"')}
+      <label class="lbl" for="name">Name your fighter</label>
       <input id="name" class="name-in" maxlength="16" placeholder="Name" value="${esc(saved.name || '')}" required>
-      <p class="lbl">Pick your avatar</p>
-      <div class="avatars" role="radiogroup">
-        ${AVATARS.map((a) => `<button type="button" class="av ${a.id === chosen ? 'on' : ''}" data-id="${a.id}" role="radio" aria-checked="${a.id === chosen}">${avatarHtml(a.id)}</button>`).join('')}
+      <p class="lbl" id="maskLbl">Pick your mask</p>
+      <div class="masks" role="radiogroup" aria-labelledby="maskLbl">
+        ${AVATARS.map((a, i) => `<button type="button" class="mask" data-id="${a.id}" role="radio" aria-label="Mask ${i + 1}" aria-checked="${a.id === chosen}">${avatarHtml(a.id)}</button>`).join('')}
       </div>
-      <button class="btn primary big" id="go">Let’s go</button>
+      <button class="btn primary big" id="go">Step in</button>
     </form>`);
-  view.querySelectorAll('.av').forEach((b) => b.addEventListener('click', () => {
+  view.querySelectorAll('.mask').forEach((b) => b.addEventListener('click', () => {
     chosen = b.dataset.id;
-    view.querySelectorAll('.av').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-checked', x === b); });
+    view.querySelectorAll('.mask').forEach((x) => x.setAttribute('aria-checked', x === b));
   }));
   $('#profileForm').addEventListener('submit', (e) => {
     e.preventDefault();
     const name = $('#name').value.trim();
     if (!name) return;
     $('#go').disabled = true;
-    $('#go').textContent = 'Joining…';
+    $('#go').textContent = 'Stepping in…';
     chan?.send('join', { pid, name, avatar: chosen });
     setTimeout(() => { const g = $('#go'); if (g && !me) { g.disabled = false; g.textContent = 'Try again'; } }, 5000);
   });
 }
 
 function showWaiting(title, sub) {
-  setView('wait', `<div class="center">${me ? avatarHtml(me.avatar, 'xl pop') : logoSvg('mark bounce')}<h1 class="title">${title}</h1><p class="sub">${sub}</p></div>`);
+  setView('wait', `<div class="center">${me ? avatarHtml(me.avatar) : mascot('guard', 'bob')}<h1 class="title slab">${title}</h1><p class="sub">${sub}</p></div>`);
 }
 
 function renderMe() {
@@ -173,13 +174,12 @@ function renderGame() {
   renderMe();
   if (key === lastKey) return;
   lastKey = key;
-  const qn = `Question ${state.qIndex + 1} of ${state.qCount}`;
 
   switch (state.phase) {
     case 'lobby':
-      return showWaiting('You’re in!', 'Watch the big screen. The game starts soon.');
+      return showWaiting('You’re on the card', 'Watch the big screen. The bell rings soon.');
     case 'intro':
-      return setView('wait', `<div class="center"><p class="lbl">${qn}</p>${logoSvg('mark bounce')}<h1 class="title">Get ready…</h1><p class="sub">Read the question on the big screen.</p></div>`);
+      return setView('wait', `<div class="center">${mascot('guard', 'bob')}<h1 class="huge slab punch" style="font-size:clamp(56px,19vw,96px)">Round ${state.qIndex + 1}</h1>${dateline(`of ${state.qCount}`).replace('class="dateline"', 'class="dateline rule-line"')}<p class="sub">Read the question on the big screen.</p></div>`);
     case 'question':
       return answered ? showLocked() : showChoices();
     case 'reveal':
@@ -187,7 +187,7 @@ function renderGame() {
     case 'leaderboard':
       return showRank(r);
     case 'podium':
-      return setView('wait', `<div class="center">${logoSvg('mark drum')}<h1 class="title">Drumroll…</h1><p class="sub">The awards are on the big screen.</p></div>`);
+      return setView('wait', `<div class="center">${mascot('think', 'bob')}<h1 class="title slab">The decision</h1><p class="sub">The judges’ scorecards are in. Eyes on the big screen.</p></div>`);
     case 'final':
       return showFinal(r);
   }
@@ -195,14 +195,13 @@ function renderGame() {
 
 function showChoices() {
   const n = state.choices.length;
+  const two = n > 4;
   setView('answer', `
-    <div class="answers n${n}">
+    <div class="corners ${two ? 'two' : ''}" ${two ? `style="grid-template-rows:repeat(${Math.ceil(n / 2)},1fr)"` : ''}>
       ${state.choices.map((c, i) => `
-        <button class="ans c-${CHOICES[i].name}" data-i="${i}" style="--i:${i}">
-          ${shapeSvg(i)}<span class="t">${esc(c)}</span>
-        </button>`).join('')}
+        <button class="corner k${i + 1}" data-i="${i}"><b>${LETTERS[i]}</b><span class="t">${esc(c)}</span></button>`).join('')}
     </div>`);
-  view.querySelectorAll('.ans').forEach((b) => b.addEventListener('click', () => {
+  view.querySelectorAll('.corner').forEach((b) => b.addEventListener('click', () => {
     const choice = Number(b.dataset.i);
     navigator.vibrate?.(30);
     write(K.answer, { code, round: state.round, q: state.qIndex, choice });
@@ -214,36 +213,35 @@ function showChoices() {
 
 function showLocked() {
   const i = myAnswer();
-  const pick = i !== null && state.choices?.[i] !== undefined
-    ? `<div class="picked c-${CHOICES[i].name}">${shapeSvg(i)}<span class="t">${esc(state.choices[i])}</span></div>` : '';
-  setView('locked', `<div class="center">${pick}<h1 class="title">Locked in</h1><p class="sub">Waiting for the others…</p></div>`);
+  const pick = i !== null && LETTERS[i] ? `<div class="picked k${i + 1} stamp">${LETTERS[i]}</div>` : mascot('think');
+  setView('locked', `<div class="center">${pick}<h1 class="title slab">Locked in</h1><p class="sub">Waiting for the bell.</p></div>`);
 }
 
 function showResult(r) {
   if (!r || !r.answered) {
-    return setView('result-none', `<div class="center"><div class="badge">⏱</div><h1 class="title">Too slow!</h1><p class="sub">No answer this time. Score ${fmt(r?.score)}</p></div>`);
+    return setView('result-none', `<div class="center">${mascot('think')}<h1 class="title slab">The bell beat you</h1><p class="sub">No answer this round. Score ${fmt(r?.score)}.</p></div>`);
   }
   if (r.correct) {
     navigator.vibrate?.([40, 60, 40]);
-    return setView('result-ok', `<div class="center"><div class="badge">✓</div><h1 class="title">Correct!</h1><p class="gain">+${fmt(r.gain)}</p><p class="sub">Score ${fmt(r.score)}</p></div>`);
+    return setView('result-ok', `<div class="center">${mascot('cheer')}<h1 class="title slab">Landed it</h1><p class="gain slab punch">+${fmt(r.gain)}</p><p class="sub">Score ${fmt(r.score)}</p></div>`);
   }
-  return setView('result-bad', `<div class="center"><div class="badge">✕</div><h1 class="title">Not this time</h1><p class="sub">Score ${fmt(r.score)}</p></div>`);
+  return setView('result-bad', `<div class="center">${mascot('ko')}<h1 class="title slab">Missed</h1><p class="sub">Shake it off. Score ${fmt(r.score)}.</p></div>`);
 }
 
 function showRank(r) {
-  if (!r) return showWaiting('You’re in!', 'You’ll join from the next question.');
-  const line = r.rank === 1 ? 'You’re in the lead!' : `${fmt(r.gap)} points behind the next place`;
-  setView('rank', `<div class="center"><p class="lbl">Your place</p><p class="place">${ordinal(r.rank)}</p><p class="sub">${fmt(r.score)} points</p><p class="chip">${line}</p></div>`);
+  if (!r) return showWaiting('You’re on the card', 'You’ll join from the next round.');
+  const line = r.rank === 1 ? 'Top of the card' : `${fmt(r.gap)} behind the next place`;
+  setView('rank', `<div class="center"><p class="huge slab punch">${ordinal(r.rank)}</p><p class="sub">${fmt(r.score)} points</p><p class="note">${line}</p></div>`);
 }
 
 function showFinal(r) {
-  if (!r) return showWaiting('That’s a wrap', 'Thanks for playing!');
-  const title = r.rank === 1 ? 'Champion!' : r.rank <= 3 ? 'On the podium!' : 'Well played!';
+  if (!r) return showWaiting('That’s the fight', 'Thanks for playing.');
+  const title = r.rank === 1 ? 'Champion' : r.rank <= 3 ? 'On the podium' : 'Well fought';
   setView('final', `
     <div class="center">
-      ${avatarHtml(me.avatar, 'xl pop')}
-      <h1 class="title">${title}</h1>
-      <p class="place">${ordinal(r.rank)}</p>
+      ${r.rank === 1 ? mascot('champ', 'bob') : avatarHtml(me.avatar)}
+      <h1 class="title slab">${title}</h1>
+      <p class="huge slab punch">${ordinal(r.rank)}</p>
       <p class="sub">of ${state.playerCount} · ${fmt(r.score)} points</p>
     </div>`);
   if (r.rank <= 3) setTimeout(() => confetti($('#confetti')), 300);

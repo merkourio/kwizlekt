@@ -1,0 +1,757 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T12:00:00Z",
+  "title": "Design System: Kwizlekt",
+  "extensions": {
+    "colorMeta": {
+      "kollekt-blue": {
+        "role": "primary",
+        "displayName": "Kollekt Blue",
+        "canonical": "oklch(51.7% 0.269 267)",
+        "tonalRamp": [
+          "oklch(15% 0.101 267)",
+          "oklch(27% 0.182 267)",
+          "oklch(39% 0.262 267)",
+          "oklch(51% 0.269 267)",
+          "oklch(63% 0.269 267)",
+          "oklch(75% 0.269 267)",
+          "oklch(86% 0.229 267)",
+          "oklch(95% 0.168 267)"
+        ]
+      },
+      "live-mint": {
+        "role": "primary",
+        "displayName": "Live Mint",
+        "canonical": "oklch(82.5% 0.179 156)",
+        "tonalRamp": [
+          "oklch(15% 0.067 156)",
+          "oklch(27% 0.120 156)",
+          "oklch(39% 0.174 156)",
+          "oklch(51% 0.179 156)",
+          "oklch(63% 0.179 156)",
+          "oklch(75% 0.179 156)",
+          "oklch(86% 0.152 156)",
+          "oklch(95% 0.112 156)"
+        ]
+      },
+      "glove-red": {
+        "role": "secondary",
+        "displayName": "Glove Red",
+        "canonical": "oklch(67.5% 0.213 25)",
+        "tonalRamp": [
+          "oklch(15% 0.080 25)",
+          "oklch(27% 0.143 25)",
+          "oklch(39% 0.207 25)",
+          "oklch(51% 0.213 25)",
+          "oklch(63% 0.213 25)",
+          "oklch(75% 0.213 25)",
+          "oklch(86% 0.181 25)",
+          "oklch(95% 0.133 25)"
+        ]
+      },
+      "bantam-yellow": {
+        "role": "tertiary",
+        "displayName": "Bantam Yellow",
+        "canonical": "oklch(86.1% 0.163 87)",
+        "tonalRamp": [
+          "oklch(15% 0.061 87)",
+          "oklch(27% 0.110 87)",
+          "oklch(39% 0.159 87)",
+          "oklch(51% 0.163 87)",
+          "oklch(63% 0.163 87)",
+          "oklch(75% 0.163 87)",
+          "oklch(86% 0.139 87)",
+          "oklch(95% 0.102 87)"
+        ]
+      },
+      "lilac": {
+        "role": "tertiary",
+        "displayName": "Lilac",
+        "canonical": "oklch(80.6% 0.109 294)",
+        "tonalRamp": [
+          "oklch(15% 0.041 294)",
+          "oklch(27% 0.073 294)",
+          "oklch(39% 0.106 294)",
+          "oklch(51% 0.109 294)",
+          "oklch(63% 0.109 294)",
+          "oklch(75% 0.109 294)",
+          "oklch(86% 0.092 294)",
+          "oklch(95% 0.068 294)"
+        ]
+      },
+      "ringside-pink": {
+        "role": "tertiary",
+        "displayName": "Ringside Pink",
+        "canonical": "oklch(80.8% 0.123 355)",
+        "tonalRamp": [
+          "oklch(15% 0.046 355)",
+          "oklch(27% 0.083 355)",
+          "oklch(39% 0.120 355)",
+          "oklch(51% 0.123 355)",
+          "oklch(63% 0.123 355)",
+          "oklch(75% 0.123 355)",
+          "oklch(86% 0.105 355)",
+          "oklch(95% 0.077 355)"
+        ]
+      },
+      "deep-violet": {
+        "role": "tertiary",
+        "displayName": "Deep Violet",
+        "canonical": "oklch(40.6% 0.224 279)",
+        "tonalRamp": [
+          "oklch(15% 0.084 279)",
+          "oklch(27% 0.152 279)",
+          "oklch(39% 0.219 279)",
+          "oklch(51% 0.224 279)",
+          "oklch(63% 0.224 279)",
+          "oklch(75% 0.224 279)",
+          "oklch(86% 0.191 279)",
+          "oklch(95% 0.140 279)"
+        ]
+      },
+      "periwinkle": {
+        "role": "tertiary",
+        "displayName": "Periwinkle",
+        "canonical": "oklch(77.3% 0.115 273)",
+        "tonalRamp": [
+          "oklch(15% 0.043 273)",
+          "oklch(27% 0.078 273)",
+          "oklch(39% 0.112 273)",
+          "oklch(51% 0.115 273)",
+          "oklch(63% 0.115 273)",
+          "oklch(75% 0.115 273)",
+          "oklch(86% 0.098 273)",
+          "oklch(95% 0.072 273)"
+        ]
+      },
+      "ring-white": {
+        "role": "neutral",
+        "displayName": "Ring White",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(27% 0.000 90)",
+          "oklch(39% 0.000 90)",
+          "oklch(51% 0.000 90)",
+          "oklch(63% 0.000 90)",
+          "oklch(75% 0.000 90)",
+          "oklch(86% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "corner-navy": {
+        "role": "neutral",
+        "displayName": "Corner Navy",
+        "canonical": "oklch(18.3% 0.084 277)",
+        "tonalRamp": [
+          "oklch(15% 0.031 277)",
+          "oklch(27% 0.057 277)",
+          "oklch(39% 0.082 277)",
+          "oklch(51% 0.084 277)",
+          "oklch(63% 0.084 277)",
+          "oklch(75% 0.084 277)",
+          "oklch(86% 0.071 277)",
+          "oklch(95% 0.052 277)"
+        ]
+      },
+      "soft-ink": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(88.5% 0.057 279)",
+        "tonalRamp": [
+          "oklch(15% 0.021 279)",
+          "oklch(27% 0.038 279)",
+          "oklch(39% 0.055 279)",
+          "oklch(51% 0.057 279)",
+          "oklch(63% 0.057 279)",
+          "oklch(75% 0.057 279)",
+          "oklch(86% 0.048 279)",
+          "oklch(95% 0.036 279)"
+        ],
+        "note": "Normative source is color-mix(in srgb, var(--ink) 84%, var(--paper)); canonical is its value in the default colourway (#DDE1FF)."
+      },
+      "ghost-ink": {
+        "role": "neutral",
+        "displayName": "Ghost Ink",
+        "canonical": "oklch(57.9% 0.230 271)",
+        "tonalRamp": [
+          "oklch(15% 0.086 271)",
+          "oklch(27% 0.155 271)",
+          "oklch(39% 0.224 271)",
+          "oklch(51% 0.230 271)",
+          "oklch(63% 0.230 271)",
+          "oklch(75% 0.230 271)",
+          "oklch(86% 0.195 271)",
+          "oklch(95% 0.144 271)"
+        ],
+        "note": "Normative source is color-mix(in srgb, var(--ink) 16%, var(--paper)); canonical is its value in the default colourway (#4C64FF)."
+      },
+      "plate-white": {
+        "role": "neutral",
+        "displayName": "Plate White",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(27% 0.000 90)",
+          "oklch(39% 0.000 90)",
+          "oklch(51% 0.000 90)",
+          "oklch(63% 0.000 90)",
+          "oklch(75% 0.000 90)",
+          "oklch(86% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "daylight-paper": {
+        "role": "neutral",
+        "displayName": "Daylight Paper",
+        "canonical": "oklch(97.0% 0.015 282)",
+        "tonalRamp": [
+          "oklch(15% 0.006 282)",
+          "oklch(27% 0.010 282)",
+          "oklch(39% 0.014 282)",
+          "oklch(51% 0.015 282)",
+          "oklch(63% 0.015 282)",
+          "oklch(75% 0.015 282)",
+          "oklch(86% 0.012 282)",
+          "oklch(95% 0.009 282)"
+        ]
+      },
+      "newsprint-cream": {
+        "role": "neutral",
+        "displayName": "Newsprint Cream",
+        "canonical": "oklch(92.7% 0.028 87)",
+        "tonalRamp": [
+          "oklch(15% 0.011 87)",
+          "oklch(27% 0.019 87)",
+          "oklch(39% 0.028 87)",
+          "oklch(51% 0.028 87)",
+          "oklch(63% 0.028 87)",
+          "oklch(75% 0.028 87)",
+          "oklch(86% 0.024 87)",
+          "oklch(95% 0.018 87)"
+        ]
+      },
+      "newsprint-black": {
+        "role": "neutral",
+        "displayName": "Newsprint Black",
+        "canonical": "oklch(18.4% 0.009 75)",
+        "tonalRamp": [
+          "oklch(15% 0.003 75)",
+          "oklch(27% 0.006 75)",
+          "oklch(39% 0.009 75)",
+          "oklch(51% 0.009 75)",
+          "oklch(63% 0.009 75)",
+          "oklch(75% 0.009 75)",
+          "oklch(86% 0.008 75)",
+          "oklch(95% 0.006 75)"
+        ]
+      },
+      "belt-gold": {
+        "role": "primary",
+        "displayName": "Belt Gold",
+        "canonical": "oklch(75.8% 0.151 82)",
+        "tonalRamp": [
+          "oklch(15% 0.057 82)",
+          "oklch(27% 0.102 82)",
+          "oklch(39% 0.147 82)",
+          "oklch(51% 0.151 82)",
+          "oklch(63% 0.151 82)",
+          "oklch(75% 0.151 82)",
+          "oklch(86% 0.128 82)",
+          "oklch(95% 0.094 82)"
+        ]
+      },
+      "newsprint-red": {
+        "role": "secondary",
+        "displayName": "Newsprint Red",
+        "canonical": "oklch(53.7% 0.200 25)",
+        "tonalRamp": [
+          "oklch(15% 0.075 25)",
+          "oklch(27% 0.135 25)",
+          "oklch(39% 0.195 25)",
+          "oklch(51% 0.200 25)",
+          "oklch(63% 0.200 25)",
+          "oklch(75% 0.200 25)",
+          "oklch(86% 0.170 25)",
+          "oklch(95% 0.125 25)"
+        ]
+      },
+      "newsprint-blue": {
+        "role": "tertiary",
+        "displayName": "Newsprint Blue",
+        "canonical": "oklch(46.4% 0.205 266)",
+        "tonalRamp": [
+          "oklch(15% 0.077 266)",
+          "oklch(27% 0.138 266)",
+          "oklch(39% 0.200 266)",
+          "oklch(51% 0.205 266)",
+          "oklch(63% 0.205 266)",
+          "oklch(75% 0.205 266)",
+          "oklch(86% 0.174 266)",
+          "oklch(95% 0.128 266)"
+        ]
+      },
+      "newsprint-green": {
+        "role": "tertiary",
+        "displayName": "Newsprint Green",
+        "canonical": "oklch(56.0% 0.134 153)",
+        "tonalRamp": [
+          "oklch(15% 0.050 153)",
+          "oklch(27% 0.090 153)",
+          "oklch(39% 0.130 153)",
+          "oklch(51% 0.134 153)",
+          "oklch(63% 0.134 153)",
+          "oklch(75% 0.134 153)",
+          "oklch(86% 0.113 153)",
+          "oklch(95% 0.083 153)"
+        ]
+      },
+      "newsprint-purple": {
+        "role": "tertiary",
+        "displayName": "Newsprint Purple",
+        "canonical": "oklch(50.0% 0.186 303)",
+        "tonalRamp": [
+          "oklch(15% 0.070 303)",
+          "oklch(27% 0.126 303)",
+          "oklch(39% 0.181 303)",
+          "oklch(51% 0.186 303)",
+          "oklch(63% 0.186 303)",
+          "oklch(75% 0.186 303)",
+          "oklch(86% 0.158 303)",
+          "oklch(95% 0.116 303)"
+        ]
+      },
+      "newsprint-orange": {
+        "role": "tertiary",
+        "displayName": "Newsprint Orange",
+        "canonical": "oklch(64.7% 0.173 46)",
+        "tonalRamp": [
+          "oklch(15% 0.065 46)",
+          "oklch(27% 0.117 46)",
+          "oklch(39% 0.169 46)",
+          "oklch(51% 0.173 46)",
+          "oklch(63% 0.173 46)",
+          "oklch(75% 0.173 46)",
+          "oklch(86% 0.147 46)",
+          "oklch(95% 0.108 46)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (Alfa Slab One)",
+        "purpose": "Titles, names, numbers and corner letters. Uppercase, fitted to its box; 190px is the ROUND N size, up to 330px on title cards."
+      },
+      "headline": {
+        "displayName": "Headline (Big Shoulders Display 800)",
+        "purpose": "The question. Fitted from 136px (100px beside an image) down to 40px."
+      },
+      "title": {
+        "displayName": "Title (Big Shoulders Display 800)",
+        "purpose": "Section headings, answer text, player names and scores."
+      },
+      "body": {
+        "displayName": "Body (Big Shoulders Text 600)",
+        "purpose": "Sentence-case explanatory lines and the reveal fact. 28px on the stage, 24px on the phone."
+      },
+      "label": {
+        "displayName": "Label (Big Shoulders Display 700, tracked)",
+        "purpose": "Datelines, the masthead line and the footer band info line."
+      },
+      "button": {
+        "displayName": "Button (Big Shoulders Display 800)",
+        "purpose": "Every control label."
+      }
+    },
+    "themes": [
+      {
+        "id": "kollekt",
+        "name": "Kollekt",
+        "default": true,
+        "paper": "#2A46FF",
+        "ink": "#FFFFFF",
+        "accent": "#42E794",
+        "accentInk": "#0C0936",
+        "second": "#FF4F4F",
+        "secondInk": "#0C0936",
+        "band": "#0C0936",
+        "bandInk": "#FFFFFF",
+        "corners": [
+          "#FF4F4F",
+          "#FFFFFF",
+          "#FFC933",
+          "#0C0936",
+          "#C3B2FF",
+          "#FF9EC4"
+        ],
+        "cornerInks": [
+          "#0C0936",
+          "#0C0936",
+          "#0C0936",
+          "#FFFFFF",
+          "#0C0936",
+          "#0C0936"
+        ]
+      },
+      {
+        "id": "daylight",
+        "name": "Daylight",
+        "paper": "#F3F4FF",
+        "ink": "#0C0936",
+        "accent": "#2A46FF",
+        "accentInk": "#FFFFFF",
+        "second": "#FF4F4F",
+        "secondInk": "#0C0936",
+        "band": "#0C0936",
+        "bandInk": "#FFFFFF",
+        "corners": [
+          "#FF4F4F",
+          "#0C0936",
+          "#12A562",
+          "#3D1CBD",
+          "#E0641A",
+          "#6C7CFF"
+        ],
+        "cornerInks": [
+          "#0C0936",
+          "#FFFFFF",
+          "#0C0936",
+          "#FFFFFF",
+          "#0C0936",
+          "#0C0936"
+        ]
+      },
+      {
+        "id": "midnight",
+        "name": "Midnight",
+        "paper": "#0C0936",
+        "ink": "#FFFFFF",
+        "accent": "#42E794",
+        "accentInk": "#0C0936",
+        "second": "#FF4F4F",
+        "secondInk": "#0C0936",
+        "band": "#2A46FF",
+        "bandInk": "#FFFFFF",
+        "corners": [
+          "#FF4F4F",
+          "#2A46FF",
+          "#FFC933",
+          "#FFFFFF",
+          "#C3B2FF",
+          "#FF9EC4"
+        ],
+        "cornerInks": [
+          "#0C0936",
+          "#FFFFFF",
+          "#0C0936",
+          "#0C0936",
+          "#0C0936",
+          "#0C0936"
+        ]
+      },
+      {
+        "id": "mint",
+        "name": "Mint",
+        "paper": "#42E794",
+        "ink": "#0C0936",
+        "accent": "#2A46FF",
+        "accentInk": "#FFFFFF",
+        "second": "#FF4F4F",
+        "secondInk": "#0C0936",
+        "band": "#0C0936",
+        "bandInk": "#FFFFFF",
+        "corners": [
+          "#FF4F4F",
+          "#0C0936",
+          "#FFFFFF",
+          "#3D1CBD",
+          "#8A1C5B",
+          "#1B6B4A"
+        ],
+        "cornerInks": [
+          "#0C0936",
+          "#FFFFFF",
+          "#0C0936",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF"
+        ]
+      },
+      {
+        "id": "newsprint",
+        "name": "Newsprint",
+        "paper": "#EFE6D2",
+        "ink": "#15120E",
+        "accent": "#E0A51A",
+        "accentInk": "#15120E",
+        "second": "#C8202B",
+        "secondInk": "#FFFFFF",
+        "band": "#15120E",
+        "bandInk": "#EFE6D2",
+        "corners": [
+          "#C8202B",
+          "#2447C9",
+          "#1F8A4C",
+          "#7A3DB8",
+          "#E0641A",
+          "#15120E"
+        ],
+        "cornerInks": [
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#FFFFFF",
+          "#15120E",
+          "#EFE6D2"
+        ]
+      }
+    ],
+    "shadows": [],
+    "rules": [
+      {
+        "name": "list-row",
+        "value": "3px",
+        "purpose": "Closes a row in a roster, undercard, results or steps list."
+      },
+      {
+        "name": "rule",
+        "value": "5px",
+        "purpose": "--rule. Buttons, fields, column dividers, datelines, plates."
+      },
+      {
+        "name": "answer-row",
+        "value": "6px",
+        "purpose": "Rules the answer rows."
+      },
+      {
+        "name": "head",
+        "value": "8px",
+        "purpose": "Heads the podium and the phone bar."
+      },
+      {
+        "name": "masthead",
+        "value": "14px",
+        "purpose": "Top rule of the stage."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The one easing curve, for one-shot entrances and presses."
+      },
+      {
+        "name": "punch",
+        "value": ".32s ease-out; from scale(1.18) with clip-path inset(0 0 100% 0)",
+        "purpose": "The signature title-card punch-in: rounds, the code, VS, the champion."
+      },
+      {
+        "name": "stamp",
+        "value": ".22s ease-out; from scale(1.6) to rotate(-8deg)",
+        "purpose": "The winning star and the locked-in letter."
+      },
+      {
+        "name": "bob",
+        "value": "1s steps(1) infinite; translateY(0) / translateY(-5%)",
+        "purpose": "Bantam bouncing on his toes in two frames."
+      },
+      {
+        "name": "tick",
+        "value": "1s steps(1) infinite; scale(1.07) for the last fifth",
+        "purpose": "The clock in its last five seconds."
+      },
+      {
+        "name": "read-bar",
+        "value": "steps(14), duration set to the reading time",
+        "purpose": "Title-card bar that fills before the question opens."
+      },
+      {
+        "name": "confetti-stepped",
+        "value": "36 slips, redrawn every 125ms, 3200ms, no fade",
+        "purpose": "Stage confetti for the champion. Phones use 120 slips with a continuous fade."
+      },
+      {
+        "name": "press",
+        "value": ".12s; scale(.97)",
+        "purpose": "Button press and hover inversion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stage",
+        "value": "1920px x 1080px, scaled to fit"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default action: square, 5px ink rule, gothic capitals. Hover inverts ink and paper.",
+      "html": "<button class=\"ds-btn\">Choose quiz.json</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: .6em; height: 60px; padding: 0 28px; border: 5px solid var(--ink, #FFFFFF); border-radius: 0; background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 28px; letter-spacing: .08em; line-height: 1; cursor: pointer; transition: transform .12s cubic-bezier(.16,1,.3,1), background-color .12s, color .12s; } .ds-btn:hover { background: var(--ink, #FFFFFF); color: var(--paper, #2A46FF); } .ds-btn:active { transform: scale(.97); } .ds-btn:focus-visible { outline: 4px solid var(--second, #FF4F4F); outline-offset: 3px; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one action Space triggers. Live-colour fill, optional key cap.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Call time<kbd class=\"ds-kbd\">Space</kbd></button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: .6em; height: 60px; padding: 0 28px; border: 5px solid var(--ink, #FFFFFF); border-radius: 0; background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 28px; letter-spacing: .08em; line-height: 1; cursor: pointer; transition: transform .12s cubic-bezier(.16,1,.3,1), background-color .12s, color .12s; } .ds-btn:hover { background: var(--ink, #FFFFFF); color: var(--paper, #2A46FF); } .ds-btn:active { transform: scale(.97); } .ds-btn:focus-visible { outline: 4px solid var(--second, #FF4F4F); outline-offset: 3px; } .ds-btn-primary { background: var(--accent, #42E794); color: var(--accent-ink, #0C0936); border-color: var(--accent, #42E794); } .ds-btn-primary:hover { background: var(--ink, #FFFFFF); border-color: var(--ink, #FFFFFF); color: var(--paper, #2A46FF); } .ds-kbd { font: 700 18px var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); letter-spacing: .1em; padding: 4px 8px; border: 2px solid currentColor; opacity: .7; }"
+    },
+    {
+      "name": "Quiet Band Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Destructive action in the footer band. Borderless and dimmed; the first press arms it in the second colour.",
+      "html": "<div class=\"ds-band-strip\"><button class=\"ds-btn-quiet\">End game</button><button class=\"ds-btn-quiet ds-armed\">Click again to end</button></div>",
+      "css": ".ds-band-strip { display: flex; gap: 14px; padding: 18px 28px; background: var(--band, #0C0936); } .ds-btn-quiet { height: 60px; padding: 0 28px; border: 5px solid transparent; border-radius: 0; background: transparent; color: var(--band-ink, #FFFFFF); opacity: .7; font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 28px; letter-spacing: .08em; line-height: 1; cursor: pointer; } .ds-btn-quiet:hover { opacity: 1; border-color: var(--band-ink, #FFFFFF); } .ds-btn-quiet:focus-visible { outline: 4px solid var(--second, #FF4F4F); outline-offset: 3px; } .ds-btn-quiet.ds-armed { opacity: 1; border-color: var(--second, #FF4F4F); color: var(--second, #FF4F4F); }"
+    },
+    {
+      "name": "Dateline",
+      "kind": "custom",
+      "refersTo": "footer-band",
+      "description": "The poster's date-and-venue line: tracked capitals between two ink rules, flanked by live-colour stars.",
+      "html": "<p class=\"ds-dateline\"><svg class=\"ds-star\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 1.6l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 17.8l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z\"/></svg><span>After round 2 of 5</span><svg class=\"ds-star\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 1.6l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 17.8l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z\"/></svg><span>The undercard</span><svg class=\"ds-star\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 1.6l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 17.8l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z\"/></svg></p>",
+      "css": ".ds-dateline { display: flex; align-items: center; justify-content: center; gap: .7em; margin: 0; padding: .42em 0; border-block: 5px solid var(--ink, #FFFFFF); background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 30px; text-transform: uppercase; letter-spacing: .16em; line-height: 1; white-space: nowrap; overflow: hidden; } .ds-dateline .ds-star { width: .8em; height: .8em; flex: none; color: var(--accent, #42E794); }"
+    },
+    {
+      "name": "Answer Corners",
+      "kind": "custom",
+      "refersTo": "answer-corner",
+      "description": "Stage answers at the reveal: ruled rows with a lettered corner block. The right row floods with the live colour; wrong rows are struck off.",
+      "html": "<ol class=\"ds-corners\"><li class=\"ds-corner ds-right\"><b style=\"background:var(--c1,#FF4F4F);color:var(--o1,#0C0936)\">A</b><span class=\"ds-t\">Kollekt</span><svg class=\"ds-star\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 1.6l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 17.8l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z\"/></svg><span class=\"ds-n\">3</span></li><li class=\"ds-corner\"><b style=\"background:var(--c2,#FFFFFF);color:var(--o2,#0C0936)\">B</b><span class=\"ds-t\">Trello</span></li><li class=\"ds-corner ds-wrong\"><b>C</b><span class=\"ds-t\">Shopify</span><span class=\"ds-n\">0</span></li></ol>",
+      "css": ".ds-corners { list-style: none; margin: 0; padding: 0; display: grid; border-bottom: 6px solid var(--ink, #FFFFFF); background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); } .ds-corner { display: flex; align-items: stretch; height: 88px; border-top: 6px solid var(--ink, #FFFFFF); } .ds-corner b { flex: none; width: 104px; display: grid; place-items: center; font-family: var(--slab, 'Alfa Slab One', Rockwell, serif); font-weight: 400; text-transform: uppercase; font-size: 56px; line-height: 1; } .ds-corner .ds-t { flex: 1; align-self: center; padding-left: 30px; font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 54px; line-height: 1; letter-spacing: .01em; white-space: nowrap; overflow: hidden; } .ds-corner .ds-n { align-self: center; padding: 0 26px 0 20px; font-family: var(--slab, 'Alfa Slab One', Rockwell, serif); font-weight: 400; text-transform: uppercase; font-size: 50px; line-height: 1; } .ds-corner .ds-star { align-self: center; width: 54px; height: 54px; transform: rotate(-8deg); } .ds-right { background: var(--accent, #42E794); color: var(--accent-ink, #0C0936); } .ds-wrong { color: color-mix(in srgb, var(--ink, #FFFFFF) 84%, var(--paper, #2A46FF)); } .ds-wrong .ds-t { text-decoration: line-through; text-decoration-thickness: 5px; } .ds-wrong b { background: transparent; color: color-mix(in srgb, var(--ink, #FFFFFF) 84%, var(--paper, #2A46FF)); box-shadow: inset 0 0 0 5px color-mix(in srgb, var(--ink, #FFFFFF) 16%, var(--paper, #2A46FF)); }"
+    },
+    {
+      "name": "Phone Answer Corner",
+      "kind": "button",
+      "refersTo": "answer-corner",
+      "description": "The same corner as a full-bleed phone button: slab letter, gothic answer, corner-colour flood.",
+      "html": "<div class=\"ds-pcorners\"><button class=\"ds-pcorner\" style=\"background:var(--c1,#FF4F4F);color:var(--o1,#0C0936)\"><b>A</b><span>Kollekt</span></button><button class=\"ds-pcorner\" style=\"background:var(--c4,#0C0936);color:var(--o4,#FFFFFF)\"><b>D</b><span>Slack</span></button></div>",
+      "css": ".ds-pcorners { display: grid; gap: 6px; padding: 6px 0; width: 390px; max-width: 100%; background: var(--paper, #2A46FF); } .ds-pcorner { display: flex; align-items: center; gap: 16px; height: 150px; padding: 10px 18px; border: 0; border-radius: 0; text-align: left; cursor: pointer; transition: transform .08s; } .ds-pcorner:active { transform: scale(.97); } .ds-pcorner:focus-visible { outline: 4px solid var(--second, #FF4F4F); outline-offset: 3px; } .ds-pcorner b { flex: none; width: 1.05em; text-align: center; font-family: var(--slab, 'Alfa Slab One', Rockwell, serif); font-weight: 400; text-transform: uppercase; font-size: 66px; line-height: 1; } .ds-pcorner span { font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 27px; line-height: 1.02; letter-spacing: .01em; }"
+    },
+    {
+      "name": "Clock",
+      "kind": "custom",
+      "refersTo": "clock",
+      "description": "The countdown disc. Live colour while time runs; second colour with a stepped tick in the last five seconds.",
+      "html": "<div class=\"ds-clocks\"><div class=\"ds-clock\"><b>14</b></div><div class=\"ds-clock ds-low\"><b>4</b></div></div>",
+      "css": ".ds-clocks { display: flex; gap: 36px; padding: 24px; background: var(--paper, #2A46FF); } .ds-clock { width: 190px; height: 190px; border-radius: 50%; display: grid; place-content: center; background: var(--accent, #42E794); color: var(--accent-ink, #0C0936); } .ds-clock b { font-family: var(--slab, 'Alfa Slab One', Rockwell, serif); font-weight: 400; text-transform: uppercase; font-size: 104px; line-height: 1; font-variant-numeric: tabular-nums; } .ds-low { background: var(--second, #FF4F4F); color: var(--second-ink, #0C0936); animation: ds-tick 1s steps(1) infinite; } @keyframes ds-tick { 0%, 79% { transform: none; } 80%, 100% { transform: scale(1.07); } } @media (prefers-reduced-motion: reduce) { .ds-low { animation: none; } }"
+    },
+    {
+      "name": "Game Code",
+      "kind": "custom",
+      "refersTo": "code-tile",
+      "description": "The join code as four live-colour tiles in slab capitals.",
+      "html": "<div class=\"ds-code\" aria-label=\"Game code YLGP\"><span>Y</span><span>L</span><span>G</span><span>P</span></div>",
+      "css": ".ds-code { display: flex; gap: 12px; width: 564px; max-width: 100%; padding: 24px; background: var(--paper, #2A46FF); } .ds-code span { flex: 1; height: 190px; display: grid; place-items: center; background: var(--accent, #42E794); color: var(--accent-ink, #0C0936); font-family: var(--slab, 'Alfa Slab One', Rockwell, serif); font-weight: 400; text-transform: uppercase; font-size: 128px; line-height: 1; }"
+    },
+    {
+      "name": "Footer Band",
+      "kind": "nav",
+      "refersTo": "footer-band",
+      "description": "The strip under every stage screen: star-separated info line with the code in the live colour, then the host controls.",
+      "html": "<footer class=\"ds-band\"><div class=\"ds-info\"><svg class=\"ds-star\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 1.6l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 17.8l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z\"/></svg><span>Code <b>YLGP</b></span><svg class=\"ds-star\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M12 1.6l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 17.8l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z\"/></svg><span>5 fighters</span></div><button class=\"ds-band-go\">Next round</button></footer>",
+      "css": ".ds-band { display: flex; align-items: center; justify-content: space-between; gap: 40px; height: 96px; padding: 0 64px; background: var(--band, #0C0936); color: var(--band-ink, #FFFFFF); } .ds-info { display: flex; align-items: center; gap: .7em; font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 700; font-size: 28px; text-transform: uppercase; letter-spacing: .14em; white-space: nowrap; } .ds-info .ds-star { width: .8em; height: .8em; color: var(--accent, #42E794); } .ds-info b { color: var(--accent, #42E794); font-weight: 800; letter-spacing: .2em; } .ds-band-go { height: 60px; padding: 0 28px; border: 5px solid var(--accent, #42E794); border-radius: 0; background: var(--accent, #42E794); color: var(--accent-ink, #0C0936); font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 28px; letter-spacing: .08em; line-height: 1; cursor: pointer; transition: background-color .12s, color .12s; } .ds-band-go:hover { background: var(--band-ink, #FFFFFF); border-color: var(--band-ink, #FFFFFF); color: var(--band, #0C0936); } .ds-band-go:focus-visible { outline: 4px solid var(--second, #FF4F4F); outline-offset: 3px; }"
+    },
+    {
+      "name": "Code Field",
+      "kind": "input",
+      "refersTo": "input-code",
+      "description": "Phone join field: slab capitals, centred and tracked, 5px ink rule. Focus inverts ink and paper.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-lbl\" for=\"ds-code-in\">Game code</label><input id=\"ds-code-in\" class=\"ds-code-in\" maxlength=\"4\" placeholder=\"ABCD\"></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 10px; width: 358px; max-width: 100%; padding: 16px; background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); } .ds-lbl { font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 17px; line-height: 1; letter-spacing: .16em; } .ds-code-in { width: 100%; height: 92px; border: 5px solid var(--ink, #FFFFFF); border-radius: 0; background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); outline: none; text-align: center; font-family: var(--slab, 'Alfa Slab One', Rockwell, serif); font-weight: 400; text-transform: uppercase; font-size: 54px; line-height: 1; letter-spacing: .22em; padding-left: .22em; caret-color: var(--second, #FF4F4F); } .ds-code-in::placeholder { color: color-mix(in srgb, var(--ink, #FFFFFF) 84%, var(--paper, #2A46FF)); opacity: .7; } .ds-code-in:focus { background: var(--ink, #FFFFFF); color: var(--paper, #2A46FF); }"
+    },
+    {
+      "name": "Gain Chip",
+      "kind": "chip",
+      "refersTo": "gain-chip",
+      "description": "Points won this round, beside a score on the fight card.",
+      "html": "<p class=\"ds-pts\">1,652<span class=\"ds-gain\">+742</span></p>",
+      "css": ".ds-pts { display: inline-flex; align-items: center; gap: 18px; margin: 0; padding: 16px 24px; background: var(--paper, #2A46FF); color: var(--ink, #FFFFFF); font-family: var(--gothic, 'Big Shoulders Display', 'Arial Narrow', sans-serif); font-weight: 800; text-transform: uppercase; font-size: 60px; line-height: 1; letter-spacing: .01em; font-variant-numeric: tabular-nums; } .ds-gain { padding: 2px 14px; background: var(--accent, #42E794); color: var(--accent-ink, #0C0936); font-size: .68em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Fight Poster",
+    "overview": "Every screen is a printed boxing bill. A question is a round, the standings are a fight card with the top two names colliding at a VS mark, and the award ceremony is the decision. The world was chosen by the user from a bolder re-roll hand; at the user's request its colours stay close to Kollekt's own, so the default colourway is Kollekt blue paper with white ink, and the original cream, black and gold poster survives as the optional Newsprint colourway.\n\nThe system is built for one hostile medium: a video-call screen share with a low frame rate and heavy compression. That is why everything is flat (one paper colour, one ink, solid fills, heavy rules) and why motion on the shared screen is short or stepped. Density is low and scale is extreme: slab capitals run up to 310px on a 1080px-tall stage, and nothing on screen competes with reading the question.\n\nTwo characters live in the world. Bantam, a small yellow boxing chick, is the mascot and changes mood by swapping whole drawings (guard, think, cheer, ko, champ). Players wear wrestling masks, 16 of them, as avatars.",
+    "keyCharacteristics": [
+      "One flat paper colour and one ink per colourway; five colourways share one structure.",
+      "One live colour, reserved for what is live or won, plus the star marks.",
+      "Two type voices: collision-scale slab capitals and compressed gothic capitals.",
+      "Heavy ink rules and star-flanked datelines divide the poster; there are no cards and no boxes with rounded corners.",
+      "Answers are lettered corners (A to F) in flat corner colours, in the same order on the stage and on the phone.",
+      "Flat throughout: no gradients, textures, glows, blur or drop shadows.",
+      "Stage motion is short one-shots and stepped loops; it reads at any frame rate."
+    ],
+    "rules": [
+      {
+        "name": "The Live Colour Rule",
+        "body": "The live colour marks what is live or won: the clock, the right answer, the primary action, the code, a gain, a revealed placing. Its only decorative use is the star marks. A panel, a heading or a divider never takes it.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Paper Rule",
+        "body": "A screen is one paper and one ink. Quieter tones are the ink mixed into the paper (Soft Ink, Ghost Ink), never a separate grey. The only other surfaces are the footer band and solid floods of the live, second or corner colours.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lettered Corner Rule",
+        "body": "An answer is never identified by colour alone. Every corner carries its slab letter and keeps the same position on the stage and on the phone. Several corner colours sit close to the paper in some colourways; the letter and the ink rule are what carry it.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Slab is for what the room shouts: titles, names, numbers, letters. Gothic capitals are for what the room reads: the question, answers, labels, buttons. Sentence case appears only in Big Shoulders Text for an explanatory line. Slab never sets a sentence.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fit-The-Box Rule",
+        "body": "Display and headline text sits in a fixed-height box and is shrunk to fit it (`data-fit=\"max,min\"`, one-line boxes fitted to width, wrapping boxes to height; a `data-fit-group` shares the smallest size, as the two names on the fight card do). Titles never wrap, nothing scrolls, and nothing overflows the stage.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fixed Stage Rule",
+        "body": "The shared screen is designed once at 1920x1080 and scaled as a whole. It does not reflow, so what the host sees is what the call sees.",
+        "section": "layout"
+      },
+      {
+        "name": "The Screen-Share Rule",
+        "body": "If it would arrive as mush through a compressed, low-frame-rate video call, it does not go on the stage. Large flat shapes and hard edges only.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Stepped Motion Rule",
+        "body": "On the stage, anything that loops or lasts longer than a third of a second advances in discrete steps. One-shot entrances are a third of a second or less. Nothing depends on 60 frames a second to make sense.",
+        "section": "components"
+      },
+      {
+        "name": "The One Move Rule",
+        "body": "The punch-in is the authored entrance and it belongs to titles: rounds, the code, VS, the champion. Supporting content simply appears.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do build every screen from one paper, one ink, heavy rules and solid floods, reading all colour from the theme variables so all five colourways work.",
+      "Do reserve the live colour for what is live or won, plus the star marks.",
+      "Do give every answer its slab letter and keep A to F in the same order on the stage and the phone.",
+      "Do set titles, names and numbers in Alfa Slab One capitals and everything read or pressed in Big Shoulders Display capitals; use sentence-case Big Shoulders Text only for explanatory lines.",
+      "Do put display text in a fixed-height box with `data-fit` so it shrinks instead of wrapping or overflowing.",
+      "Do divide space with ink rules (3, 5, 6, 8 or 14px) and star-flanked datelines.",
+      "Do keep stage motion to one-shots of a third of a second or less and stepped loops, and honour reduced motion.",
+      "Do change Bantam's mood by swapping the pose, and draw any new mark as flat inline SVG in theme colours.",
+      "Do write in fight-night voice: rounds, fighters, the bell, the card, the decision."
+    ],
+    "donts": [
+      "Don't use gradients, textures, grain, glows, blur, translucent layers or drop shadows anywhere; they do not survive the screen share.",
+      "Don't round the corners of containers, buttons, fields or tiles. Circles belong to the clock, the swatch dot and the characters.",
+      "Don't set answers as rounded colour tiles under a floating white card; answers are ruled rows with a lettered corner block.",
+      "Don't introduce a grey. Quieter tones are the ink mixed into the paper.",
+      "Don't run continuous or full-screen motion on the stage, or loop anything smoothly there.",
+      "Don't let anything compete with the question: no second focal point on a question screen beyond the round title, the clock and Bantam.",
+      "Don't hard-code a colour in a component. The fixed-colour exceptions are Bantam's yellow body and navy eyes, the masks, and the white plates behind images and the QR code.",
+      "Don't make the stage responsive. It is one 1920x1080 composition, scaled."
+    ]
+  }
+}

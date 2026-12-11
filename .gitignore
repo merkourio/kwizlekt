@@ -3,3 +3,10 @@
 quizzes/*
 !quizzes/demo/
 .DS_Store
+
+# Impeccable working files (decision rounds, references, review captures)
+.impeccable/decision/
+.impeccable/reference/
+.impeccable/review/
+.impeccable/questions/
+.impeccable/mocks/
