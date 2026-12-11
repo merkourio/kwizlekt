@@ -1,0 +1,80 @@
+/* Kwizlekt: shared tokens and pieces. Kollekt blue + Montserrat. */
+
+@font-face { font-family: 'Montserrat'; src: url('../fonts/Montserrat-Medium.otf') format('opentype'); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('../fonts/Montserrat-SemiBold.otf') format('opentype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Montserrat'; src: url('../fonts/Montserrat-Bold.otf') format('opentype'); font-weight: 700 900; font-display: swap; }
+
+:root {
+  --blue: #2A46FF;
+  --blue-deep: #1B2FD1;
+  --indigo: #0C0936;
+  --indigo-2: #161160;
+  --violet: #3D1CBD;
+  --mint: #3FE08F;
+  --coral: #FF4F5E;
+  --amber: #FFB21E;
+  --lilac: #8B5CF6;
+  --cyan: #1EC8E8;
+  --paper: #F5F6FF;
+  --ink: #0C0936;
+
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
+
+  font-family: 'Montserrat', system-ui, sans-serif;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+* { box-sizing: border-box; }
+h1, h2, h3, p, ol, ul, figure { margin: 0; }
+html, body { margin: 0; color: #fff; background: var(--indigo); -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+
+/* Answer colours. Text colour is chosen per hue for contrast. */
+.c-blue   { --c: var(--blue);  --on: #fff; }
+.c-coral  { --c: var(--coral); --on: #fff; }
+.c-amber  { --c: var(--amber); --on: var(--ink); }
+.c-mint   { --c: var(--mint);  --on: var(--ink); }
+.c-violet { --c: var(--lilac); --on: #fff; }
+.c-cyan   { --c: var(--cyan);  --on: var(--ink); }
+
+/* Brand lockup */
+.brand { display: inline-flex; align-items: center; gap: .55em; }
+.brand .mark { height: 1.05em; width: auto; }
+.wm { font-weight: 700; letter-spacing: .22em; }
+
+/* Avatars: emoji on a rounded tile; size with font-size. */
+.avatar {
+  display: inline-grid; place-items: center; flex: none;
+  width: 1em; height: 1em; border-radius: 28%;
+  background: var(--av);
+  box-shadow: inset 0 -.06em 0 rgba(0, 0, 0, .18);
+}
+.avatar .e { font-size: .62em; line-height: 1; transform: translateY(.02em); }
+.avatar.pop { animation: pop .6s var(--spring) both; }
+
+/* The mark as a loader: bars bounce in turn. */
+.mark.bounce rect, .mark.drum rect { transform-box: fill-box; transform-origin: 50% 100%; animation: bar 1.1s var(--ease) infinite; }
+.mark.bounce rect:nth-child(2), .mark.drum rect:nth-child(2) { animation-delay: .12s; }
+.mark.bounce rect:nth-child(3), .mark.drum rect:nth-child(3) { animation-delay: .24s; }
+.mark.drum rect { animation-duration: .32s; animation-name: drum; }
+@keyframes bar { 0%, 60%, 100% { transform: scaleY(1); } 30% { transform: scaleY(.55); } }
+@keyframes drum { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.7); } }
+
+.mark.rise rect { transform-box: fill-box; transform-origin: 50% 100%; animation: rise .9s var(--spring) both; }
+.mark.rise rect:nth-child(1) { animation-delay: .15s; }
+.mark.rise rect:nth-child(2) { animation-delay: .3s; }
+.mark.rise rect:nth-child(3) { animation-delay: .45s; }
+@keyframes rise { from { transform: scaleY(0); } }
+@keyframes pop { from { transform: scale(.3); opacity: 0; } }
+@keyframes up { from { transform: translateY(30px); opacity: 0; } }
+@keyframes fade { from { opacity: 0; } }
+
+#confetti { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

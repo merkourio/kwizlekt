@@ -1,0 +1,5 @@
+# Real quizzes stay out of the public repo (their answers would be readable).
+# Keep them in Nextcloud and load the folder on the host screen.
+quizzes/*
+!quizzes/demo/
+.DS_Store

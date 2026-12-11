@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "title": "Kwizlekt Demo Quiz",
+  "defaults": { "timeLimit": 15, "points": 1000, "speedBonus": true, "readTime": 3 },
+  "questions": [
+    {
+      "id": "logo",
+      "text": "Warm-up: which app does this logo belong to?",
+      "image": "images/logo.svg",
+      "choices": ["Kollekt", "Trello", "Shopify", "Slack"],
+      "correct": 0,
+      "reveal": "Easy points. Kollekt is DK Company's B2B ordering platform."
+    },
+    {
+      "id": "minutes",
+      "text": "How many minutes are there in a day?",
+      "choices": ["1,000", "1,140", "1,440", "2,400"],
+      "correct": 2
+    },
+    {
+      "id": "fabrics",
+      "text": "Which of these is a fabric?",
+      "choices": ["Denim", "Twill", "Linen", "Velcro"],
+      "correct": [0, 1, 2],
+      "reveal": "Any of the first three counts. Velcro is a fastener (and a brand name)."
+    },
+    {
+      "id": "hygge",
+      "text": "What does the Danish word \"hygge\" roughly mean?",
+      "choices": ["Cosy contentment", "A cinnamon pastry", "A winter storm"],
+      "correct": 0,
+      "timeLimit": 10
+    },
+    {
+      "id": "great-wall",
+      "text": "True or false: the Great Wall of China is visible from space with the naked eye.",
+      "choices": ["True", "False"],
+      "correct": 1,
+      "reveal": "A myth. The wall is long but far too narrow to see from orbit."
+    }
+  ]
+}
